@@ -1,0 +1,7 @@
+html, body, #root { height: 100%; margin: 0; }
+.application { display: flex; height: 100%; flex-direction: column; }
+header { padding: 8px; }
+header .fui-Toolbar { gap: 6px; }
+.address { display: flex; flex: 1; gap: 6px; min-width: 0; }
+.address .fui-Input { flex: 1; min-width: 0; }
+.browser-view { display: flex; flex: 1; min-height: 0; width: 100%; }
